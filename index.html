@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Theme-calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container" id="calcontainer">
+      <div class="calc">
+        <p class="p">calc</p>
+        <div class="themecon">
+          <p>theme</p>
+          <div class="theme">
+            <div class="themeNumbers">
+              <span id="dark">1</span>
+              <span id="light">2</span>
+              <span id="darkblue">3</span>
+            </div>
+            <div class="togglemode">
+              <button id="togglebtn"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <input type="text" id="display" />
+      <div class="keycon">
+        <div class="keys">
+          <button onclick="addValues('7')">7</button>
+          <button onclick="addValues('8')">8</button>
+          <button onclick="addValues('9')">9</button>
+          <button onclick="deleteValues()" id="fxnbtn" class="del">Del</button>
+
+          <button onclick="addValues('4')">4</button>
+          <button onclick="addValues('5')">5</button>
+          <button onclick="addValues('6')">6</button>
+          <button onclick="addValues('+')">+</button>
+
+          <button onclick="addValues('1')">1</button>
+          <button onclick="addValues('2')">2</button>
+          <button onclick="addValues('3')">3</button>
+          <button onclick="addValues('-')">-</button>
+
+          <button onclick="addValues('.')">.</button>
+          <button onclick="addValues('0')">0</button>
+          <button onclick="addValues('/')">/</button>
+          <button onclick="addValues('*')">x</button>
+        </div>
+        <div class="fxns">
+          <button id="reset" class="fxnbtn" onclick="resetValue()">Reset</button>
+          <button id="equal"  onclick="evaluateValues()">=</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
